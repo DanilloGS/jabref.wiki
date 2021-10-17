@@ -42,3 +42,6 @@
 |354|Tamanho do nome > 0                       |Enquanto tamanho maior que 0                        |Quando tamanho igual a 0                          |
 |354|Char na posição 0 igual a {               |Enquanto char 0 igual a {                           |Quando char 0 diferente de {                      |
 
+
+* **Obs.**: Métodos com condições booleanas e privados não foram documentados
+
