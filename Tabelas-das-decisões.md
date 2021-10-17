@@ -30,3 +30,8 @@
 |106|O char não deve ser uma letra maiúscula   |O char deve ser uma letra minuscula                 |O char deve ser uma letra maiúscula               |
 |111|Próxima palavra começa com letra maiúscula|O primeiro char deve ser maiúsculo                  |O primeiro char deve ser minusculo                |
 |112|O char seguinte é um espaço               |O char deve ser um espaço                           |O char deve ser diferente de espaço               |
+
+### latexFree
+|D  |Condição                                  |Situação para True                                  |Situação para False                               |FIELD5|
+|---|------------------------------------------|----------------------------------------------------|--------------------------------------------------|------|
+|364|Se latexFreeAuthor for null               |Quando latexFreeAuthor igual a nulo                 |Quando latexFreeAuthor diferente de nulo          |      |
