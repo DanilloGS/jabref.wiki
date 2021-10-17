@@ -32,6 +32,6 @@
 |112|O char seguinte é um espaço               |O char deve ser um espaço                           |O char deve ser diferente de espaço               |
 
 ### latexFree
-|D  |Condição                                  |Situação para True                                  |Situação para False                               |FIELD5|
-|---|------------------------------------------|----------------------------------------------------|--------------------------------------------------|------|
-|364|Se latexFreeAuthor for null               |Quando latexFreeAuthor igual a nulo                 |Quando latexFreeAuthor diferente de nulo          |      |
+|D  |Condição                                  |Situação para True                                  |Situação para False                               |
+|---|------------------------------------------|----------------------------------------------------|--------------------------------------------------|
+|364|Se latexFreeAuthor for null               |Quando latexFreeAuthor igual a nulo                 |Quando latexFreeAuthor diferente de nulo          |
